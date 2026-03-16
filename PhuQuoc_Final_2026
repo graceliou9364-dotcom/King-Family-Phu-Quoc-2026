@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHU QUOC 2026 | Family Luxury Escape</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --gold: #C5A059; --dark: #121212; --beige: #F9F6F2; --white: #FFFFFF; }
+        body { margin: 0; font-family: 'Noto Sans TC', sans-serif; background: var(--beige); color: var(--dark); }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; letter-spacing: 2px; }
+        
+        /* 導航與音樂 */
+        .top-bar { position: fixed; top: 0; width: 100%; background: rgba(18,18,18,0.9); color: var(--gold); padding: 10px; z-index: 100; text-align: center; font-size: 0.8rem; }
+
+        /* 首頁視覺 */
+        .hero { height: 100vh; background: url('https://images.unsplash.com/photo-1589779202405-f129ac27307a?auto=format&fit=crop&w=1600&q=80') center/cover; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero-overlay { background: rgba(0,0,0,0.4); padding: 40px; border: 1px solid var(--gold); }
+        
+        /* 滑動卡片區 */
+        .section { padding: 40px 20px; max-width: 600px; margin: auto; }
+        .card { background: white; border-radius: 15px; padding: 25px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .day-tag { color: var(--gold); font-weight: bold; border-bottom: 1px solid var(--gold); margin-bottom: 15px; display: inline-block; }
+        
+        /* 交互清單 */
+        .todo-item { display: flex; align-items: flex-start; margin: 12px 0; font-size: 0.95rem; line-height: 1.5; }
+        .todo-item input { margin-right: 12px; margin-top: 5px; accent-color: var(--gold); width: 18px; height: 18px; }
+        .price { color: var(--gold); font-size: 0.8rem; font-family: serif; display: block; margin-top: 5px; }
+        
+        /* 特殊板塊 */
+        .memo-box { background: #F0EDE9; padding: 15px; border-radius: 8px; font-size: 0.85rem; border-left: 4px solid var(--gold); margin: 15px 0; }
+        .btn-map { display: inline-block; margin-top: 10px; color: #4A90E2; text-decoration: none; font-size: 0.85rem; }
+
+        /* 底部導航 */
+        .nav-tabs { display: flex; justify-content: space-around; background: var(--dark); padding: 15px; position: sticky; bottom: 0; }
+        .nav-tabs a { color: white; text-decoration: none; font-size: 0.8rem; opacity: 0.7; }
+    </style>
+</head>
+<body>
+
+<div class="top-bar">✈️ JX705 | 距離出發還有 <span id="countdown">--</span></div>
+
+<section class="hero">
+    <div class="hero-overlay">
+        <p>THE LUXE COLLECTION</p>
+        <h1>PHU QUOC</h1>
+        <p>For King • Grace • Yuki • Crystal • Apple • Yijun<br>Special Guests: Shirley & Una</p>
+    </div>
+</section>
+
+<section class="section" id="itinerary">
+    <h2 style="text-align:center;">Daily Schedule</h2>
+    
+    <div class="card">
+        <span class="day-tag">DAY 05 | 3/24 TUE</span>
+        <h3>Relaxation Day</h3>
+        <div class="memo-box">
+            <b>💆 Fiona Spa 預約小抄：</b><br>
+            "Hi, I'd like to book 60m massage for 6 adults at 20:00. We stay at New World. Do you have free pickup?"
+        </div>
+        <div class="todo-item"><input type="checkbox"> 17:30 Camia 餐廳夕陽晚餐 <span class="price">Approx. 1,000 TWD per guest</span></div>
+        <div class="todo-item"><input type="checkbox"> 20:00 Fiona Spa 按摩 <span class="price">Approx. 600 TWD per guest</span></div>
+    </div>
+
+    <div class="card">
+        <span class="day-tag">DAY 06 | 3/25 WED</span>
+        <h3>Sweet Home</h3>
+        <div class="memo-box">
+            <b>💰 機場退稅 (VAT Refund) 流程：</b><br>
+            1. Check-in前找海關蓋章 (出示發票+護照)<br>
+            2. 檢查商品 (需全新未拆)<br>
+            3. 過安檢後至 VAT Cashier 領現金 (VND)
+        </div>
+        <div class="todo-item"><input type="checkbox"> 12:00 Nage 海景餐廳 <span class="price">Approx. 1,000 TWD per guest</span></div>
+        <div class="todo-item"><input type="checkbox"> 16:00 抵達機場辦理退稅與登機</div>
+    </div>
+</section>
+
+<section class="section" id="packing" style="background:white; border-radius: 30px 30px 0 0;">
+    <h2 style="text-align:center;">Packing List</h2>
+    <div class="card" style="box-shadow:none; border: 1px solid #EEE;">
+        <b>🗂️ 必備文件</b>
+        <div class="todo-item"><input type="checkbox"> 護照 (正本+影本存手機)</div>
+        <div class="todo-item"><input type="checkbox"> 星宇航空電子機票</div>
+        <div class="todo-item"><input type="checkbox"> 新版美金百元鈔 (換匯用)</div>
+        <br>
+        <b>🍼 孩子專屬 (Shirley/Una)</b>
+        <div class="todo-item"><input type="checkbox"> 小兒常備藥 (退燒/腸胃)</div>
+        <div class="todo-item"><input type="checkbox"> 兒童物理性防曬/防蚊液</div>
+        <div class="todo-item"><input type="checkbox"> 挖沙工具/抗UV泳衣</div>
+    </div>
+</section>
+
+<div class="nav-tabs">
+    <a href="#itinerary">📅 行程</a>
+    <a href="#packing">📦 打包</a>
+    <a href="https://www.google.com/maps" target="_blank">📍 地圖</a>
+</div>
+
+<script>
+    // 倒數計時器
+    const target = new Date("March 20, 2026 14:40:00").getTime();
+    setInterval(() => {
+        const now = new Date().getTime();
+        const d = Math.floor((target - now) / (1000 * 60 * 60 * 24));
+        document.getElementById("countdown").innerHTML = d + " 天";
+    }, 1000);
+</script>
+
+</body>
+</html>
